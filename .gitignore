@@ -1,3 +1,15 @@
 .DS_Store
-examples/
 *.log
+__pycache__/
+*.pyc
+examples/**/literature/pdfs/
+examples/**/literature/text/
+examples/**/literature/benchmark/*.pdf
+examples/**/submission/style-benchmarks/*.pdf
+examples/**/submission/style-benchmarks/*.txt
+examples/**/search_full/
+examples/**/draft/figures/export/*.png
+examples/**/draft/figures/export/*.tif
+
+# Full demo run (large, derived, contains extracted third-party text): local only. Publish only examples/minimal-input/.
+examples/llm-survey-demo/
