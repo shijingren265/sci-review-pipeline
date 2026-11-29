@@ -16,7 +16,7 @@ esac
 
 for d in "${dests[@]}"; do
   mkdir -p "$d"
-  for item in "$HERE"/sci-[0-9][0-9]-* "$HERE/_shared" "$HERE/tools"; do
+  for item in "$HERE"/sci-[0-9][0-9]-* "$HERE/pre-literature" "$HERE/_shared" "$HERE/tools"; do
     name="$(basename "$item")"; dest="$d/$name"
     if [[ -e "$dest" || -L "$dest" ]]; then
       if [[ -L "$dest" ]]; then rm "$dest"; else echo "skip $dest (exists, not a symlink)"; continue; fi

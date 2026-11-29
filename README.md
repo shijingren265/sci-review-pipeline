@@ -43,6 +43,13 @@ mechanical citation checks. Full rules live in [`_shared/conventions.md`](_share
 Order: `01 -> 02 -> 03 -> ... -> 14 -> (waiting for reviews) -> 15`. Journal selection stays at `12`
 (after drafting) by design; `01` records only a target tier.
 
+## Standalone: pre-literature
+[`pre-literature/`](pre-literature/) is a separate, self-contained skill (independent of the modules
+above) that turns a topic + keywords into a ranked, categorised reading list in **one run with one
+gate**: `n` papers (default 50) over the last `years_back` years (default 10), with OpenAlex citations,
+DOI/open-access links, downloaded PDFs, and the abstracts grouped into exactly 5 categories.
+See [`pre-literature/README.md`](pre-literature/README.md).
+
 ## The 03 results table
 `sci-03` writes `search/results.md` with exactly these columns:
 

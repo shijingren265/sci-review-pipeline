@@ -1,0 +1,11 @@
+topic: LLM development
+# The topic is a concept, not a verbatim phrase: synonyms anchor the search to how papers phrase it.
+topic_synonyms: [large language model, LLM]
+keywords: [post-training, post training, mixture of experts, MoE, compression, latency]
+n: 50
+years_back: 10
+n_categories: 5
+arxiv_categories: [cs.CL, cs.LG]
+exclude_terms: []
+query_mode: focused
+weights: {relevance: 0.5, impact: 0.5}

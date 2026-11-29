@@ -1,0 +1,7 @@
+# Runs and downloaded PDFs stay local.
+out/
+papers/
+.cache/
+__pycache__/
+*.pyc
+*.pdf

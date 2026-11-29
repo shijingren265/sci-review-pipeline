@@ -1,0 +1,9 @@
+topic: Autonomous Driving
+keywords: [simulation, driver behavior, heterogeneity, mode]
+n: 50
+years_back: 10
+n_categories: 5
+arxiv_categories: []   # e.g. [cs.RO, cs.LG]; empty = no category filter
+exclude_terms: []
+query_mode: focused
+weights: {relevance: 0.5, impact: 0.5}

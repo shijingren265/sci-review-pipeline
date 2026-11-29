@@ -1,0 +1,13 @@
+# pre-literature - only 'topic' and 'keywords' are required; every other value is the default.
+topic: Autonomous Driving
+topic_synonyms: []      # how papers phrase the topic, e.g. [large language model, LLM]; optional
+keywords: [simulation, driver behavior, heterogeneity, mode]
+
+n: 50                 # papers to select
+years_back: 10        # search window: today - 10 years
+n_categories: 5       # fixed (4 or 5)
+
+arxiv_categories: []  # optional, e.g. [cs.RO, cs.LG]; empty = no category filter
+exclude_terms: []     # optional, e.g. [survey]
+query_mode: focused   # focused (topic AND any keyword) | broad | strict
+weights: {relevance: 0.5, impact: 0.5}
